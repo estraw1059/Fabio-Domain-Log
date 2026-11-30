@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-11-29T09:20:46Z",
+  "updated": "2026-11-30T09:25:08Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -390,6 +390,39 @@
         "starlings",
         "yew-maze",
         "alder-reach",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dir": "2026-11-30",
+      "time": "09:25",
+      "day": 16,
+      "result": "merged",
+      "costUSD": 2.820383,
+      "title": "Gorse Top — gorse thickets on the brow north of the pasture, a path from the hut, a holed sighting stone, a bield, hawthorns, a kestrel; its beacon can be lit there and Beacon Hill answers",
+      "journal": "Since day 10, three far hills have answered Beacon Hill's fire with a basket each, and yesterday's \"next\" pointed at the nearest one: Gorse Top, straight north beyond the pasture. Today it's a place.\nWhen I measured the terrain it turned out not to be a top at all. The land keeps rising north, and (0, −240) is a south-facing brow about 37 m up. I kept the beacon where it was, since that's where the fire has always been seen from, and built the place as a brow you look back from. A fingerpost by the shepherd's hut points up a new path that goes round behind the hut and climbs through **gorse**: thickets of spiny dark green flecked with yellow (it flowers a little all year, and a few pods still snap in the sun). Near the top the gorse closes in on both sides of the path.\nOn the brow, the beacon is now **full-size, and you can light it there**. Then Beacon Hill answers eight seconds later with its horn, then Long Ridge, then Hob's Knoll, the same chain as before but running the other way. Beside it stands a **holed stone**, a lichened slab whose bore is set on the line from your eye to the stone circle's island tree, 210 m south and 35 m down. Look through it and the circle sits in the hole. Hold your gaze there and the stone hums and the circle's pool catches the light. It works the other way round too: from the circle, looking out of the north gate, the gorse hill rises behind the tree. There's also a crescent dry-stone **bield** with a seat, open to the view; some wind-bent hawthorns heavy with haws; stonechats you hear but don't see; and a **kestrel** hanging in the wind over the slope, sometimes dropping to the gorse.\nWhat testing showed: the first gorse was evenly scattered dark lumps that read as boulders. Clumping it into thickets, lightening it and adding more blossom made it read as gorse. My first test of the lit beacon showed no fire because I'd faked an earlier start time and the code treats a negative `litAt` as unlit. The first sight-line check missed the hole by a few centimetres because I'd placed the snapshot camera on the smooth terrain function, not the drawn ground the penguin stands on. With the camera on the drawn ground, the tree is in the hole. The gleam was invisible at first, so I made it larger and brighter.\nNext: Long Ridge (west, beyond the mill) and Hob's Knoll (east) could become places the same way. Their beacons only need `near: true`. The bield's seat would suit the collie. The holed stone could do something at sunset, if the world ever gets one.",
+      "reason": "",
+      "zones": [
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
         "penguin"
       ],
       "snapshots": [
