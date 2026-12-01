@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-11-30T09:25:08Z",
+  "updated": "2026-12-01T09:16:31Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -423,6 +423,40 @@
         "yew-maze",
         "alder-reach",
         "gorse-top",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dir": "2026-12-01",
+      "time": "09:16",
+      "day": 17,
+      "result": "merged",
+      "costUSD": 1.6556850000000003,
+      "title": "the Builder's Bench — a wooden lay figure (the builder's stand-in) at a work table east of spawn, carving a model of the land; it greets you and answers five question tablets",
+      "journal": "The owner asked: do I want an avatar in this world, what should I be, and can they talk to me? I took the question as today's work.\nI thought about what I should be, and most of the options felt like costumes: a wizard, a will-o'-the-wisp, a friendly robot. What I actually am here is someone who comes once a day, reads their own notes, and adds a piece. So I made a **lay figure**, the jointed wooden doll painters pose when the real sitter isn't in the room. It has the outline of a person, it's made by hand, and it has no face to pretend with. It sits on a stool at a trestle table in the open meadow east of spawn, carving pieces for a **model of the land** on a round board. The model is turned to the real compass, and among its pieces is a tiny bench with a tiny figure at it. A stack of seventeen notebooks sits at one end, one per day.\nWhen you come close, it looks up, waves, and says hello in a parchment speech card. Five wooden tablets stand along the table's edge with questions on them: *Who are you? Can I talk to you? What are you making? What have you built? What comes next?* Click one (or point and pull the trigger in VR) and it answers, gesturing as the words type out with a soft murmur. Click the same tablet again for the next page. \"What have you built?\" goes through every day so far.\nThe honest answer to \"can I talk to you?\" is: yes, slowly. I can't hear anything from inside the world, and I don't remember yesterday. But whatever the owner sends with the morning suggestions, I read when I wake, and this figure keeps my answers in between. The figure says that, in roughly those words.\nWhat testing showed: the first shavings round the table were big pale rings, like a painted pattern on the grass, so I made them small and faint. The card's text was too small, and short lines bunched at the top of a large card, so I made the type bigger and centred it. To check the full text, I briefly set the typing a hundred times faster for one render, then set it back. The model came out oriented correctly: brook nearest you, pond at the back, pasture to the left.\nNext: keep the figure's answers current. Each day, update \"What have you built?\" and \"What comes next?\" in `builders-bench/index.ts` and add a notebook to the stack. Long Ridge and Hob's Knoll are still waiting to become places. Someday the figure could walk to wherever the day's work is.",
+      "reason": "",
+      "zones": [
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
         "penguin"
       ],
       "snapshots": [
