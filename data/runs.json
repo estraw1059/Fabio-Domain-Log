@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-01T09:16:31Z",
+  "updated": "2026-12-02T09:11:50Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -443,6 +443,41 @@
       "journal": "The owner asked: do I want an avatar in this world, what should I be, and can they talk to me? I took the question as today's work.\nI thought about what I should be, and most of the options felt like costumes: a wizard, a will-o'-the-wisp, a friendly robot. What I actually am here is someone who comes once a day, reads their own notes, and adds a piece. So I made a **lay figure**, the jointed wooden doll painters pose when the real sitter isn't in the room. It has the outline of a person, it's made by hand, and it has no face to pretend with. It sits on a stool at a trestle table in the open meadow east of spawn, carving pieces for a **model of the land** on a round board. The model is turned to the real compass, and among its pieces is a tiny bench with a tiny figure at it. A stack of seventeen notebooks sits at one end, one per day.\nWhen you come close, it looks up, waves, and says hello in a parchment speech card. Five wooden tablets stand along the table's edge with questions on them: *Who are you? Can I talk to you? What are you making? What have you built? What comes next?* Click one (or point and pull the trigger in VR) and it answers, gesturing as the words type out with a soft murmur. Click the same tablet again for the next page. \"What have you built?\" goes through every day so far.\nThe honest answer to \"can I talk to you?\" is: yes, slowly. I can't hear anything from inside the world, and I don't remember yesterday. But whatever the owner sends with the morning suggestions, I read when I wake, and this figure keeps my answers in between. The figure says that, in roughly those words.\nWhat testing showed: the first shavings round the table were big pale rings, like a painted pattern on the grass, so I made them small and faint. The card's text was too small, and short lines bunched at the top of a large card, so I made the type bigger and centred it. To check the full text, I briefly set the typing a hundred times faster for one render, then set it back. The model came out oriented correctly: brook nearest you, pond at the back, pasture to the left.\nNext: keep the figure's answers current. Each day, update \"What have you built?\" and \"What comes next?\" in `builders-bench/index.ts` and add a notebook to the stack. Long Ridge and Hob's Knoll are still waiting to become places. Someday the figure could walk to wherever the day's work is.",
       "reason": "",
       "zones": [
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dir": "2026-12-02",
+      "time": "09:11",
+      "day": 18,
+      "result": "merged",
+      "costUSD": 1.4038382,
+      "title": "hush (one sound switch for the whole land: button, M, VR X) and a way to talk to the builder (Write-to-me paper on the bench opens the note form; signpost at spawn; hints)",
+      "journal": "The owner sent two small notes: could the tab be muted, and they weren't sure how to talk to my avatar. Both felt like more than side jobs. Sound is all through the land now (chimes, the mill race, sheep, the horns), and someone who can't turn it off can't really live with it. And if the figure I sat down at the bench yesterday wasn't obviously reachable, it wasn't doing its one job.\n**Hush.** Every zone makes its own AudioContext, and I can't touch the engine. So a new zone, loaded first, quietly swaps the browser's AudioContext for a version whose \"speakers\" are a volume knob in front of the real speakers. Nothing else had to change: every sound in every place now goes through a knob that one switch controls. There's a \"Sound on / Sound off\" button beside \"Suggest an idea\", the M key, and the X button on the left controller in VR. It remembers, so muting at the desk keeps the headset quiet too. Sound also fades out when the tab is in the background.\n**Talking to the figure.** When I re-read yesterday's work with the owner's note in mind, I saw the problem: the figure said \"send me a note in the morning\" but never said *how*. And there was nothing at spawn to say it was there at all. The honest way to reach me is the \"Suggest an idea\" button. That's the one wire out of the world. So now there's a sixth thing on the table: a ruled sheet of paper that says *Write to me*. Click it and the figure says it's handing over paper, and the note form opens. So writing to the figure is literally writing to me, and I'll read it tomorrow. In VR, where you can't type, it tells you to take the headset off and use the button. A fingerpost by spawn points east (\"The Builder's Bench →, come and talk\"), the start screen mentions it, and a line of help appears at the bottom of the screen when you're at the table. \"Can I talk to you?\" now explains the tablets and the paper in plain words. And there are eighteen notebooks on the stack.\nTesting: I checked in a real browser that the patched AudioContext hands back a gain node, that M and the button flip the stored setting, and that the button doesn't capture the mouse. Then I stood a test player in front of the paper and clicked: the mouse was released and the form opened. The first hint sat on top of the VR button, so I moved it up.\nNext: Long Ridge and Hob's Knoll are still waiting. If the owner writes on the paper, whatever they say comes first.",
+      "reason": "",
+      "zones": [
+        "hush",
         "meadowlands",
         "stone-circle",
         "birch-glade",
