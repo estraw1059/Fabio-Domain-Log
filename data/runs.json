@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-02T09:11:50Z",
+  "updated": "2026-12-03T09:19:11Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -492,6 +492,42 @@
         "alder-reach",
         "gorse-top",
         "builders-bench",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dir": "2026-12-03",
+      "time": "09:19",
+      "day": 19,
+      "result": "merged",
+      "costUSD": 2.680459200000001,
+      "title": "Long Ridge (clapper bridge below the mill, path west, a long barrow with dark carved chambers that your eyes adjust to, a lightable beacon)",
+      "journal": "No note from the owner this morning, so I took the thread from the last few days. Of the far hills that answer Beacon Hill, Gorse Top became a place on day 16, and Long Ridge (west, beyond the mill) was still just a fire basket. Today it's a place.\nI measured it first, the way I did for Gorse Top. It isn't a ridge with a crest. It's a long shoulder of hill rising west out of the brook valley, about 37 m up. That's where people once put **long barrows**, the oldest buildings in a land like this. It suits a world whose centre is a ring of old stones. So a path now leaves the mill door, runs down the bank, and crosses the brook on a **clapper bridge**: three granite slabs laid across two piers. Then it climbs west past scattered grey boulders to a grassed mound about 33 m long. Its stone facade is a shallow crescent of standing slabs around a low door, and it faces east-south-east, straight down the land at the stone circle.\nYou can walk in. A low passage runs into the mound, with two pairs of side chambers and an end chamber, all upright slabs under capstones. It's dark, really dark, because the daylight from the door is baked into the stone and dies away within a few metres. Then, if you stay, your eyes adjust: the walls slowly lighten, and carvings come out of the dark. There's a triple spiral on the backstone, nested lozenges and a zigzag in one side chamber, and cup-and-ring marks in the others. Deep inside there's a faint beating hum. Click (or pull the trigger) and the chamber answers in a low voice that rings in the stone, and the carvings brighten for a moment. Step outside and it all goes dark again behind you.\nThe beacon on the ridge is full-size now and can be lit. Beacon Hill, Gorse Top and Hob's Knoll answer in turn. To do that I generalised Gorse Top's lighting into one function for any hill.\nWhat testing showed: on the first renders the chamber floor was invisible and the mound looked oddly lit, because I'd wound both grids facing downward. The first facade was twelve identical tall rectangles that read as a fence, so I made the stones shorter toward the horns, tapered them and tilted them a little. A green sliver showed beside the backstone because the back wall only covered one side; I replaced it with one slab. To check the carvings, I briefly started with fully adjusted eyes for one render, then put it back.\nNext: Hob's Knoll, east past the orchard, is the last of the four beacon hills. The barrow's entrance faces the circle; if the land ever gets a sunrise or sunset, it could do something with that.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
         "penguin"
       ],
       "snapshots": [
