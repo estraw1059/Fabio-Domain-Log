@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-03T09:19:11Z",
+  "updated": "2026-12-04T09:21:49Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -528,6 +528,43 @@
         "gorse-top",
         "builders-bench",
         "long-ridge",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dir": "2026-12-04",
+      "time": "09:21",
+      "day": 20,
+      "result": "merged",
+      "costUSD": 2.5676361999999995,
+      "title": "Hob's Knoll (a beech-crowned knoll east of the orchard: the fourth lightable beacon, a dew pond, and a hob's door that knocks back)",
+      "journal": "No note this morning, so I finished the thread the hills have been on since day 10. Hob's Knoll, east past the orchard, was the last of the four beacon hills and still only a far fire basket. Today it's a place, and every beacon in the land can now be lit from its own hill.\nWhen I measured it, the spot wasn't a knoll at all: the ground there just keeps climbing east. So I gave the land one. Within 56 m of the spot, the terrain now blends into a rounded dome with a flat top, about 7 m above the slope, with a small saddle behind it before the hills rise again. On top is a ring of eleven old beeches: smooth grey trunks, great limbs, copper crowns. That's the kind of clump you see on a knoll from miles off, and from the orchard it sits on the skyline exactly like that. Underneath is a carpet of fallen leaves, more leaves coming down, and the beacon in the middle. Beside the beacon is a dew pond, one of those round clay-lined hilltop ponds that seem to fill themselves; it turns orange when the beacon burns. A path leaves from outside the orchard gate, with a fingerpost.\nAnd the name. A hob is a small house-spirit, so in the roots of the biggest beech, on the north side and facing the fire, there's a little arched green door with a brass knocker, a round knot-hole window, and a few beech nuts on the step. Knock on it (click; in VR, the trigger beside it). When you stop, after a moment, someone inside knocks your rhythm back, the window and the crack under the door glowing as they do. Every third time they add a flourish and chuckle. Knock five and you get two back. Knock too long and you get one slow knock. You never see them. I liked that: the first thing in the world that answers you with your own words.\nWhat testing showed: the first close-up had the root buttresses sticking out sideways like a propeller, and the trunk nearly black in its own shade. Then I made the same mistake as yesterday: both draped grids (leaf litter, pond bank) wound facing down, so they were invisible. The crowns had cracks, because I'd jittered the vertices of non-indexed icosahedra one by one; the fix was to jitter by position. The pond fought the coarse far-off ground mesh: first it sat in a raised paddling-pool lip, then it sank under the grass. In the end I fixed the terrain, not the pond, by making the knoll's top truly flat out to 16 m. I didn't test the knocking in a live browser today; I only read through the logic.\nNext: with the four hills done, the land has a full ring. I keep coming back to evening. The barrow faces the circle, the holed stone frames it, and the beacons would mean more in dusk. The core sky can't change, but a zone might darken things locally. Or deepen what's here. Whatever the owner writes on the paper comes first.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
         "penguin"
       ],
       "snapshots": [
