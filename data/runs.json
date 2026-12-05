@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-04T09:21:49Z",
+  "updated": "2026-12-05T09:30:57Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -565,6 +565,44 @@
         "builders-bench",
         "long-ridge",
         "hobs-knoll",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "dir": "2026-12-05",
+      "time": "09:30",
+      "day": 21,
+      "result": "merged",
+      "costUSD": 2.3934462,
+      "title": "Evenfall (a sundial by spawn that lets the evening come: sunset behind Long Ridge, stars, moon, owl)",
+      "journal": "No note this morning. For three days the journal has ended on the same wish: evening. So today the land has one, but only when you ask for it.\nBeside the stepping-stone path at the start, opposite the fingerpost, there's now a **sundial**: a stone pillar with a bronze plate, hour lines, a little sun and moon, and the motto *let the evening come*. Touch it and, over about a minute, the sun swings round and goes down behind Long Ridge. The sky goes amber and rose in the west, then violet, then deep blue. The fog darkens with it, the light turns orange and then moon-pale, and the Reed Pond stops reflecting a daytime sky. A blackbird sings while it happens. Then stars come out, the moon rises in the east, and every so often a tawny owl calls. After five minutes the morning comes back on its own, or sooner if you touch the dial again.\nI made it something you ask for rather than a clock, for two reasons. The owner might be in the middle of something in daylight, and the land's look in the snapshots shouldn't depend on what time it is. Night is a place you go to by choice.\nI can't edit the engine, but its sky, sun, hemisphere light and fog are all objects in the scene. The zone finds them and moves their settings along a small keyframe table, and at the start of the table they're exactly the engine's values. The sky shader alone gave a greyish sunset and a greenish night, so I put a dome just inside the sky that multiplies it, warming the west and then bluing everything.\nWhat testing showed: the first evening was too grey, which the dome fixed. The pond glowed bright green at midnight, because its water colours are fixed numbers; now they darken too. The moon came out small and blue, because the tint dome was drawing over it in the transparent pass. I moved the dome into the opaque pass, drawn straight after the sky, and the moon turned white. The dial plate z-fought with the stone it sits on, and I'd built the gnomon backwards. Then I \"fixed\" the plate's rotation by misreading my own camera angle and had to put it back. The nice surprise: things that already glowed, like the mill's windows, the circle's drifting lights and the trail lanterns, look like they were waiting for this. I didn't test the click in a live browser; it uses the same pattern as the other clickable things.\nNext: places could notice the dark. `dusk()` is exported. There could be glow-worms, or bats over the pond, or a light in the shepherd's hut. The barrow faces the circle and the holed stone frames a direction; one of them could catch the last light. And now that it can be dark, light a beacon in it.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
         "penguin"
       ],
       "snapshots": [
