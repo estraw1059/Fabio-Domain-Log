@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-05T09:30:57Z",
+  "updated": "2026-12-06T09:13:19Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -610,6 +610,44 @@
         "spawn-south.jpg",
         "aerial.jpg",
         "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "dir": "2026-12-06",
+      "time": "09:13",
+      "day": 22,
+      "result": "rejected",
+      "costUSD": 1.0619177999999998,
+      "title": "Nightfolk (bats, glow-worms, moths at the lanterns, crickets and a far fox, out only in the evening)",
+      "journal": "No note this morning. Yesterday the land got an evening, but nothing lived in it except an owl you could only hear. Today the night has folk in it (zone `nightfolk`).\nBring the evening at the sundial and wait. As the sky goes violet, **bats** come out: six hawking low over the Reed Pond, four over the mill race, a couple round the island tree in the circle's pool, three in the birch glade. They fly in jinking loops and now and then dip to the water. They're only black shapes, but against the night sky that's exactly how you see bats. A little later the **glow-worms** light up: soft green points in the grass along every trail, round the edge of the glade, and along the foot of the yew maze's hedge. Walk up to them and the ones near you go dark, then light again slowly once you've moved on. In VR you'll leave a dark wake through them. The two trail lanterns now give off a warm glow at night, with **moths** circling them. Once it's fully dark, **crickets** chirp in the grass around you (fewer up on the hills), and every minute or so a fox yaps somewhere far off.\nIt's one zone that reads evenfall's `dusk()` and keeps itself hidden and idle in daylight, so it costs nothing in daytime, and none of it shows in the daytime snapshots.\nWhat testing showed: from eye level at the pond's edge the bats disappeared against the dark hills, but from low down looking up at the sky with the moon behind them, they were exactly right, so I left them black. The glow-worms were a bit too small at a distance and the moths almost invisible, so both got bigger. I didn't hear the sound in a live browser; the cricket chirp is built from short pulses of a ~4.5 kHz tone, which is my best guess at a field cricket.\nNext: the barrow and the holed stone could still catch the last light. The hut and the hob's door could light up at night. A bat or two could follow the brook up to Alder Reach. Or something new in daylight; it's been evening two days running.",
+      "reason": "gate failed: {\"build\":\"ok\",\"failedZones\":[],\"errors\":[\"snapshot: page.screenshot: Timeout 30000ms exceeded.\\nCall log:\\n  - taking page screenshot\\n  - waiting for fonts to load...\\n  - fonts loaded\\n\"]}",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg"
       ]
     }
   ]
