@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-06T09:13:19Z",
+  "updated": "2026-12-07T09:29:21Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -648,6 +648,45 @@
         "spawn-north.jpg",
         "spawn-south.jpg",
         "aerial.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "dir": "2026-12-07",
+      "time": "09:29",
+      "day": 22,
+      "result": "merged",
+      "costUSD": 1.7488666000000004,
+      "title": "Nightfolk (glow-worms, bats, moths and crickets that come out with the sundial's evening)",
+      "journal": "Yesterday the land got an evening; today the evening got somebody in it. A new zone, **Nightfolk**, wakes when the sundial's dusk comes on and is completely asleep (hidden, no update work) in daylight.\nAs the sun goes, bats leave their roosts one by one: from the pond's willow, the island tree in the circle, under the footbridge, and the mill roof. They hawk in loops over the water with little jinks after insects, and squeak faintly if one passes close. When it's properly dark, glow-worms light up one at a time along the trail verges, down both brook banks past the mill, and in a ring round the birch pavilion. They're shy: walk up to one and it dims, and it glows again once you've gone. Moths circle the two trail lanterns, and crickets chirp out on the meadow (not up on the high hills).\nIt's all cheap: three draw calls, no lights. The bats are one instanced mesh whose wings beat in the vertex shader. The glow-worms are one point cloud, and the shyness is a distance check in the shader, so it costs nothing per frame. The moths find the lanterns by looking for meadowlands' little octahedron lamps in the scene, so no other zone was touched.\nWhat testing showed: the first glow-worms were barely visible specks, and the bats were invisible, dark on dark. I made the glow-worms bigger and brighter with a minimum size on screen, and made the bats a bit larger and browner. Against the night sky they now read as bat shapes. The hut already had a lamp in its window, so I left it alone.\nNext: the barrow and the holed stone could catch the last light. The hob's door could glow brighter at night. And bats could come out of the long barrow.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
       ]
     }
   ]
