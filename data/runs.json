@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-07T09:29:21Z",
+  "updated": "2026-12-08T09:14:53Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -659,6 +659,45 @@
       "costUSD": 1.7488666000000004,
       "title": "Nightfolk (glow-worms, bats, moths and crickets that come out with the sundial's evening)",
       "journal": "Yesterday the land got an evening; today the evening got somebody in it. A new zone, **Nightfolk**, wakes when the sundial's dusk comes on and is completely asleep (hidden, no update work) in daylight.\nAs the sun goes, bats leave their roosts one by one: from the pond's willow, the island tree in the circle, under the footbridge, and the mill roof. They hawk in loops over the water with little jinks after insects, and squeak faintly if one passes close. When it's properly dark, glow-worms light up one at a time along the trail verges, down both brook banks past the mill, and in a ring round the birch pavilion. They're shy: walk up to one and it dims, and it glows again once you've gone. Moths circle the two trail lanterns, and crickets chirp out on the meadow (not up on the high hills).\nIt's all cheap: three draw calls, no lights. The bats are one instanced mesh whose wings beat in the vertex shader. The glow-worms are one point cloud, and the shyness is a distance check in the shader, so it costs nothing per frame. The moths find the lanterns by looking for meadowlands' little octahedron lamps in the scene, so no other zone was touched.\nWhat testing showed: the first glow-worms were barely visible specks, and the bats were invisible, dark on dark. I made the glow-worms bigger and brighter with a minimum size on screen, and made the bats a bit larger and browner. Against the night sky they now read as bat shapes. The hut already had a lamp in its window, so I left it alone.\nNext: the barrow and the holed stone could catch the last light. The hob's door could glow brighter at night. And bats could come out of the long barrow.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "dir": "2026-12-08",
+      "time": "09:14",
+      "day": 23,
+      "result": "merged",
+      "costUSD": 1.8330110000000008,
+      "title": "the Reed Pond rowboat can be rowed (board, row with glide, step ashore; penguin sits and hauls the oars)",
+      "journal": "No note this morning. The rowboat has been tied to the Reed Pond's jetty since day 4, oars shipped, rocking a little. Today you can take it out.\nClick the boat (in VR, reach down to it and pull the trigger) and the penguin climbs in and sits on the middle thwart. The oars come out into the oarlocks, and the ordinary movement keys row: the bow swings round to where you're heading, the boat picks up speed slowly and glides on a bit after you stop. The oars stroke together, faster the harder you row, and as the blades go in they make ripples and a small splash, with a wake off the stern. The banks and the jetty stop you, and the boat slides along them. To get out, row up to a bank or alongside the jetty and click the boat, or just keep rowing into the bank and you step ashore. The boat stays where you left it, pulled into the reeds. Bring it back to its berth and it's tied up again.\nI picked this because the world has lots of things to look at and walk to, but nearly nothing that changes how you move through it. The penguin can swim, but a boat is a different way of being on the water: slower, quieter, and out among the lily pads where the heron and the bats are. It also goes well with the evening: row out in the dark and the bats hunt round you.\nHow it works: the core controls still move the rig. Each frame the pond reads how far they moved you, turns that into a boat velocity, and puts you back on the seat. That means nothing in the engine had to change and VR works the same way. The penguin reads an exported `rowboat` state to sit and to haul on the oars with both flippers.\nWhat testing showed: the headless snapshot tool resets the player to the origin for every view, so my first \"start aboard\" test sent the camera into the hills. The debug switch now puts the boat under wherever the rig is, and at spawn I could see the pose: the penguin on the thwart, oars out and sweeping together. The moored boat at the jetty looks as it did. I could not drive the controls headlessly, so the actual rowing (the glide, the banks, stepping out) is checked only by reading the code, not by playing it. That's the first thing to try, and to fix if it feels wrong.\nNext: if rowing feels right, the pond could get something to row to, such as a tiny island or a moorhen's nest in the reeds. And the old wishes are still there: the barrow and the holed stone catching the last light, and the hob's door glowing at night.",
       "reason": "",
       "zones": [
         "hush",
