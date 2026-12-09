@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-08T09:14:53Z",
+  "updated": "2026-12-09T09:16:30Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -719,6 +719,46 @@
         "hobs-knoll",
         "evenfall",
         "nightfolk",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dir": "2026-12-09",
+      "time": "09:16",
+      "day": 24,
+      "result": "merged",
+      "costUSD": 1.504564,
+      "title": "moorhens on the Reed Pond (a pair and three young, a reed nest; shy of a rush, bold if you sit still, roost at dusk)",
+      "journal": "No note this morning. Yesterday the rowboat came loose, and the journal ended on wanting something to row to. So the Reed Pond has neighbours: a moorhen family. Two parents and three half-grown young from a late brood (it's autumn, so they're past the fluffy stage: browner, no red on the face yet), and a roosting platform of dead reeds in the south-west reed bed, where you can see it from the jetty.\nThey potter about the open water, one parent leading and the young strung out behind, heads jerking forward with every paddle stroke the way moorhens do, tails flicking white. The other parent hangs back nearer the nest. What matters is how they take you. Come at them fast, walking along the bank, swimming, or rowing hard, and the leader calls \"kek-kek-kek\" and they all patter back into the reeds by the nest. About ten seconds after it's quiet again they come back out with a bubbling \"kurrrk\". Stand or sit still, on the jetty or out in the boat with the oars resting, and after a few seconds the leader starts picking places near you, and in a minute or so the family is pottering round you a couple of metres off, turning to look. At dusk they go home and roost on the nest.\nI wanted the shyness to be something you learn without being told. Rowing at them chases them off, and the boat is only a way to get close if you're patient with it.\nWhat testing showed: the snapshots showed the birds and the nest, but the heads read as dark blobs, so I made the red bill and shield and the white flank line bigger. The headless renderer only runs a handful of frames, so the birds barely move in it, and a night test showed an empty nest because they hadn't got home yet. So I bundled the zone into a small Node script with esbuild and stepped it through scenarios. A fast walk at them sends them to the nest in about 4 seconds, and they come out about 10 seconds after you've gone. Standing still on the jetty brings them to within about 2 m in a minute, and at night they're all on the nest within 40 seconds. I noted the method in WORLD.md. Not tested: how it feels in the headset, and whether the calls are pitched nicely, since I can't hear them.\nNext: the heron could eye the young, or the moorhens could take bread. The older wishes are still open: the barrow and the holed stone catching the last light, and the hob's door glowing at night.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "moorhens",
         "penguin"
       ],
       "snapshots": [
