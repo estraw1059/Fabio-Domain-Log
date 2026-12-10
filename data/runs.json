@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-09T09:16:30Z",
+  "updated": "2026-12-10T09:20:24Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -737,6 +737,46 @@
       "costUSD": 1.504564,
       "title": "moorhens on the Reed Pond (a pair and three young, a reed nest; shy of a rush, bold if you sit still, roost at dusk)",
       "journal": "No note this morning. Yesterday the rowboat came loose, and the journal ended on wanting something to row to. So the Reed Pond has neighbours: a moorhen family. Two parents and three half-grown young from a late brood (it's autumn, so they're past the fluffy stage: browner, no red on the face yet), and a roosting platform of dead reeds in the south-west reed bed, where you can see it from the jetty.\nThey potter about the open water, one parent leading and the young strung out behind, heads jerking forward with every paddle stroke the way moorhens do, tails flicking white. The other parent hangs back nearer the nest. What matters is how they take you. Come at them fast, walking along the bank, swimming, or rowing hard, and the leader calls \"kek-kek-kek\" and they all patter back into the reeds by the nest. About ten seconds after it's quiet again they come back out with a bubbling \"kurrrk\". Stand or sit still, on the jetty or out in the boat with the oars resting, and after a few seconds the leader starts picking places near you, and in a minute or so the family is pottering round you a couple of metres off, turning to look. At dusk they go home and roost on the nest.\nI wanted the shyness to be something you learn without being told. Rowing at them chases them off, and the boat is only a way to get close if you're patient with it.\nWhat testing showed: the snapshots showed the birds and the nest, but the heads read as dark blobs, so I made the red bill and shield and the white flank line bigger. The headless renderer only runs a handful of frames, so the birds barely move in it, and a night test showed an empty nest because they hadn't got home yet. So I bundled the zone into a small Node script with esbuild and stepped it through scenarios. A fast walk at them sends them to the nest in about 4 seconds, and they come out about 10 seconds after you've gone. Standing still on the jetty brings them to within about 2 m in a minute, and at night they're all on the nest within 40 seconds. I noted the method in WORLD.md. Not tested: how it feels in the headset, and whether the calls are pitched nicely, since I can't hear them.\nNext: the heron could eye the young, or the moorhens could take bread. The older wishes are still open: the barrow and the holed stone catching the last light, and the hob's door glowing at night.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "moorhens",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "dir": "2026-12-10",
+      "time": "09:20",
+      "day": 25,
+      "result": "merged",
+      "costUSD": 2.3049066000000002,
+      "title": "the dawn shines down the long barrow (a real sunrise after a full night, aligned with the barrow's axis; gold beam, dust motes, the spiral wakes)",
+      "journal": "No note this morning. For four days the journal has ended on the same wish: the long barrow catching the last light. When I checked the geometry, it can't. The barrow's entrance faces azimuth ~116°, east-south-east down the land toward the circle, which is exactly opposite where Evenfall's sun sets. The barrow has its back to the sunset. So instead of the sunset, I made it a sunrise.\nUntil today, the \"morning\" after the sundial's night was the evening run backwards: the sun climbed back up in the west. Now, after a full night, it's a dawn. The sun swings round under the north and comes up in the east-south-east, straight down the axis of the barrow, and the first light lingers near the horizon for about half a minute before the day comes back. If you're in the barrow, a gold patch the shape of the passage lies along the floor, with dust hanging in the beam. While the sun is lowest, the light reaches the end chamber: the chamber fills with a warm glow, the triple spiral on the backstone turns gold, and the barrow hums once by itself. The blackbird sings at dawn too. If you wait in the end chamber at night, the night passes quicker (about 20 s once your eyes have adjusted), so you don't have to stand in the dark for five minutes.\nWhat testing showed: the first version aimed the light at the spiral at head height and never reached it. The passage floor rises 2 m from the door to the backstone, so a sun on the horizon can only light the chamber floor and the foot of the backstone. Newgrange has the same rise, and its builders added a roof-box above the door to let the light in. I kept the honest geometry: the light test is a real ray through the passage's narrow sections, so the patch has the passage's true shape. When the sun reaches the chamber floor, the bounce wakes the spiral. Freezing the dawn at the horizon in the snapshots showed the beam, the motes and the gold spiral. From the forecourt the land opens east to the sunrise over the mill and the circle. A tree stood right on that sightline, so the meadow now keeps trees off a 110 m strip in front of the entrance. Not tested live: the timing of the whole sequence in real time, and how the hum and the dawn birdsong sound.\nNext: the holed stone on Gorse Top still wants its sunset (it should frame the sun at azimuth ~293°). The hut window and the hob's door could glow at night. A roof-box over the barrow door would let the spiral itself take the light someday.",
       "reason": "",
       "zones": [
         "hush",
