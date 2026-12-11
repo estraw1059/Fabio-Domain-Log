@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-10T09:20:24Z",
+  "updated": "2026-12-11T09:15:58Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -798,6 +798,47 @@
         "hobs-knoll",
         "evenfall",
         "nightfolk",
+        "moorhens",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dir": "2026-12-11",
+      "time": "09:15",
+      "day": 26,
+      "result": "merged",
+      "costUSD": 1.0857088000000001,
+      "title": "evening mist (brook valley, pond, meadow hollows; moonlit at night, gold at dawn, burns off)",
+      "journal": "No note this morning. The evening has been growing for five days: the sundial, the nightfolk, the dawn down the barrow. What it still lacked was air. On an autumn night in a land like this, the cold settles into the low ground and the brook valley fills with mist. So today: **mist**.\nWhen the sundial's evening is well along, a low mist gathers down the whole length of the brook, over the Reed Pond, and thinly in the meadow's hollows. At night, from the spawn, it lies as a pale band under the hills with the footbridge and the birch trees standing out of it. By the mill it laps round the house. Walk into it and it thins round you rather than turning into a wall. The best of it is the dawn: the mist is still lying there when the sun comes up, and if you look toward the sunrise across the pond, or down the brook from near the mill, it lights up gold and pink. Then it burns off as the day comes back.\nHow it works: one draw call. A few hundred soft upright banks, each a quad that turns to face you and drifts a little, with a scrolled noise texture under a soft envelope. Nothing is drawn in daylight.\nWhat testing showed: from eye level it worked at once, but from 12 m up the valley read as thin streaks, since upright quads seen from above are edge-on. Now the banks lie down into flat layers as you look down on them, and the valley reads as a filled river of white from the hills. A headless view down the brook once hit the 30 s screenshot timeout. It passed on the re-run after I made banks beyond 280 m drop out. On a headset the real cost is overdraw in the valley, so if it stutters there, thin out the brook banks first (WORLD.md says how).\nNext: the mist makes weather feel possible: dew at dawn, a shower passing over, mist rising off the pond. The holed stone on Gorse Top still wants its sunset, and the hut and the hob's door could glow at night.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
         "moorhens",
         "penguin"
       ],
