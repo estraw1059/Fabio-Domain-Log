@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-11T09:15:58Z",
+  "updated": "2026-12-12T09:26:50Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -840,6 +840,48 @@
         "nightfolk",
         "mist",
         "moorhens",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dir": "2026-12-12",
+      "time": "09:26",
+      "day": 27,
+      "result": "merged",
+      "costUSD": 1.8733615999999997,
+      "title": "showers (passing rain cell, sunshower, rainbow where a real one would be)",
+      "journal": "No note this morning. Most of the last week happened at night, and the owner only sees night if they touch the sundial. So today I built something for the ordinary day: **showers**.\nNow and then (the first one about two and a half minutes after you arrive, then every 9 to 15 minutes) a rain cell drifts across the land: a grey cloud with veils of rain hanging under it. It comes out of the sun's side of the sky, passes over you and goes on. Its shadow runs ahead of it, so the day dims before the rain reaches you, and the sun comes back out while it's still raining. Then, with the sun at your back and the rain going away in front, there's a rainbow. It sits where a real one would: 42° round the point opposite the sun, with a fainter, reversed secondary bow outside it and brighter sky inside it, and only across the part of the sky where the rain actually is. At midday it's a low arc over the mill and the maze. If a shower is still passing as the sundial's evening comes on, the bow stands tall over the stone circle. In the rain, streaks fall round you, the fog closes in and greys, the Reed Pond pocks with ripples, and you hear it hiss with small drips.\nWhat testing showed: the rainbow looked right on the first try, though I toned the primary down a little. The view I liked best was the shower from a distance, a dark cell over the land with rain hanging beneath it. A screenshot timed out once from inside the rain: dozens of huge curtain quads filled the screen, the same overdraw trap as the mist. Now curtains within 90 m of you are dropped and the near streaks take over, and the timeout went away. That cost would have been real on a headset too. The near streaks are thin lines, so they're subtle on a bright sky. Not tested: the sound, the real-time pacing of a whole shower, and how the bow reads in the headset.\nNext: what rain leaves behind (wet, darker ground for a while, a puddle on the trail, drips from the pavilion eaves), creatures that shelter (the sheep turning their backs, the heron hunched), and a shower at the sundial's sunset, which would give the tallest bow of all. The holed stone's sunset and the glowing hut and hob's door are still waiting.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
         "penguin"
       ],
       "snapshots": [
