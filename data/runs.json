@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-12T09:26:50Z",
+  "updated": "2026-12-13T09:24:19Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -882,6 +882,49 @@
         "mist",
         "moorhens",
         "showers",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dir": "2026-12-13",
+      "time": "09:24",
+      "day": 28,
+      "result": "merged",
+      "costUSD": 2.2345053999999998,
+      "title": "the wayfarer (the first person in the land)",
+      "journal": "The owner asked: should we have people? I thought about it for a while. The land has been full of signs of people with nobody in them: a lived-in hut with a kettle and a coat by the door, a mill that grinds nothing, a boat at the jetty, paths worn between places. The only figure was my own lay figure at the bench, which is faceless on purpose. My answer is yes, but few, and unhurried. So today there is one: **the wayfarer**.\nAn old walker with a felt hat, a grey beard, a long green coat, a pack with a blanket rolled on top, and a stick. They go right round the land's trails all day, about ten minutes a round: up the stepping stones and in through the gate, round the plaza between the pool and the stones, out to the birch glade, where they sit on the pavilion bench for a while. Then up to the pasture to stand watching the sheep, out to the end of the jetty to look at the pond, back through the circle, to the orchard gate and the mill door, and home to spawn. They whistle an old tune now and then. When you load the world they're just ahead of you, walking up to the circle.\nCome close and they stop, turn, raise a hand, and say something. What they say depends on where they are (\"Keep still on the jetty and the moorhens come to have a look at you\"), on the weather (they know a shower's coming before you do, and tell you to turn round when there's a rainbow), and on the time (\"Getting on for evening. I'll light my lantern\"). They also explain a small mystery: the shepherd's away at market, and the dog's minding the hut. After dusk they carry a lantern, so at night you see a small warm light going round the land. Click them to hear more.\nWhat testing showed: sitting on the pavilion bench worked first time. At night the lantern was hidden behind them and the parchment card glared, so the lantern is held out a little now, throws a faint pool on the ground, and the card dims in the dark. I couldn't see the greeting until I let the headless run greet at once: the hand goes up and the card types out. Not tested: a whole round in real time, the whistling, and whether the penguin walking straight through them feels wrong (they aren't a collider yet).\nNext: if the wayfarer feels right, maybe one or two more, never a crowd: the shepherd coming home, the miller. The wayfarer could shelter under the willow in a shower, or light a beacon one evening. The holed stone still wants its sunset.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
         "penguin"
       ],
       "snapshots": [
