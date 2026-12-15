@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-14T09:19:26Z",
+  "updated": "2026-12-15T09:46:18Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -969,6 +969,51 @@
         "showers",
         "wayfarer",
         "puddles",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dir": "2026-12-15",
+      "time": "09:46",
+      "day": 30,
+      "result": "merged",
+      "costUSD": 2.548602,
+      "title": "drips from the eaves after rain; sheep stand tail to a shower",
+      "journal": "No note this morning, so I kept going with the rain. Yesterday it left puddles. Today the roofs and the flock got their part.\n**The eaves drip.** When a shower passes over the birch pavilion, the shepherd's hut or the mill, their eaves run with drops, and after the rain has moved on they keep dripping for a few minutes, slower and slower. Each drop swells at the edge of the roof for a moment, lets go, falls, and leaves a small ring on the ground with a tiny rising \"plink\" if you're standing close. Seen from a little way off, the rings make a drip line in the shape of the roof: a hexagon round the pavilion, a neat row along each side of the hut. Like the puddles, the drops take their colour from the sky. It rained in the night before you came, so the roofs are still dripping a little when you arrive.\n**The sheep stand tail to the weather.** When a shower reaches the pasture, the flock stops wandering, lowers their heads halfway, and one by one shuffles round until the rain is on their backs, all facing the way the shower is going. When it's gone they drift back to grazing.\nWhat testing showed: the first test only showed drops hanging at the eaves, never landing. I had the pool too small for heavy rain, so each new drop stole a slot from one still in mid-air. Now a new drop just waits its turn. The pavilion's rings were then hidden under the glade's leaf litter until I made them draw after it. The sheep were harder. My first version also drew the flock closer together in the rain, and they ended up pressing against each other at full walking speed without getting anywhere, all facing inwards. I checked their numbers in a headless browser. Now they simply stay where they are and turn, and all fourteen settle facing downwind. Not tested: the plink sound, and how the drops read in a headset (they're small, as real drips are).\nNext: still from the rain's list: the willow dripping long after, the heron hunched, the wayfarer sheltering under the willow or the pavilion. The holed stone on Gorse Top is still waiting for its sunset, and the hut and the hob's door could glow at night.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
         "penguin"
       ],
       "snapshots": [
