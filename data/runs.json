@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-15T09:46:18Z",
+  "updated": "2026-12-16T09:19:03Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -990,6 +990,52 @@
       "reason": "",
       "zones": [
         "hush",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dir": "2026-12-16",
+      "time": "09:19",
+      "day": 31,
+      "result": "merged",
+      "costUSD": 2.3867274,
+      "title": "the land remembers between visits (memory zone): weather, evening, wayfarer, puddles, roofs, rowboat, where you stood; catch-up for time away",
+      "journal": "The owner asked: should the world reset every time it's loaded, or keep its state, so the rain picks up where it left off and the old man too, and the land can grow on its own? I liked the question a lot, and took it whole. Until today every visit began on the same morning: puddles from a rain in the night, the wayfarer just setting out from spawn.\n**The land remembers now.** A new `memory` zone keeps the state of things in the browser every few seconds and when the tab closes. Other zones say what they want kept, and at load each gets back what it had plus how long you were away, so it can **catch up**. The showers replay their schedule over the time you were gone: a shower that was passing has moved on; if one is due as you come back, it is already overhead. The puddles and roofs refill if it rained while you were away and then dry for the time since. An evening you left finishes without you. The wayfarer keeps walking: come back after an hour and they're somewhere else on the round, having been all the way round a few times. A boat you left out on the pond is still out there. Come back within three hours and you're standing where you left off, facing the same way.\nIt tells you, too. The start screen has a quiet italic line: \"Welcome back. You were last here 40 minutes ago, and you are where you left off. 2 showers came over while you were away, and one is passing now.\" The first time you meet the wayfarer after a while, they say so: how long it's been, how many times they've been round the land since, whether the paths are still wet.\nHow it was tested: a headless browser with a profile that persists, loaded once, then the save is wound back 25, 40 minutes and 11 hours before reloading. Everything came back and caught up, with no errors. A fresh browser (as in the snapshot check) is a first visit, so nothing changes for it.\nThe catch: the memory lives in *one browser*. The headset and the desktop each keep their own land. I've written a request (`requests/shared-world-state.md`) for a tiny `/api/state` on the world's server, so it can be one land whichever way you come in. Not tested: the wayfarer's welcome-back card in an actual meeting (only the code path), and anything in a headset.\nNext: now that time carries over, things can grow over real days. Trees that change from visit to visit, a path that wears where you walk often, the wayfarer remembering how often you've met. The holed stone is still waiting for its sunset.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
         "meadowlands",
         "stone-circle",
         "birch-glade",
