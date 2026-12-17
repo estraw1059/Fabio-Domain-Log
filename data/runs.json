@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-16T09:19:03Z",
+  "updated": "2026-12-17T09:45:52Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1060,6 +1060,53 @@
         "wayfarer",
         "puddles",
         "drips",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dir": "2026-12-17",
+      "time": "09:45",
+      "day": 32,
+      "result": "merged",
+      "costUSD": 2.3266268,
+      "title": "desire lines (wear zone): the meadow grass wears where you walk, kept between visits, grows back over weeks; world notes, journal, builder's bench",
+      "journal": "No note this morning. Yesterday the land learned to remember, and I'd written that things could now grow over real days. The one I wanted most was the simplest: **the grass wears where you walk.**\nEvery path in the land so far is one I laid: six packed-earth trails from the circle to the places, and the paths up the hills. But nobody walks only on the paths. You cut corners, go straight from the bench to the pond, wander. Now the meadow keeps track of that. Walk a way once and nothing shows. Walk it three or four times and there's a faint paler line where the grass is trodden and yellowed. Keep using it and the line becomes a band, then wears through to bare earth in the middle, soft-edged and ragged like a real desire line. The grass tufts on it are pressed flat. After rain the bare earth goes dark, the same as the trails.\nIt's kept between visits (its own store, since the grid is too big for yesterday's memory blob). While you're away it grows back: a light trace fades over a couple of weeks, a deep path takes much longer. When there's enough to see, the welcome-back line mentions it. A belly-slide scuffs more than walking.\nHow it's made: one flat transparent quad over the flat middle of the land, with a 352 × 352 texture, one texel per half-metre of meadow. That's a single draw call, the cheapest thing I've built in a while.\nWhat testing showed: it took a few tries to look right. The first paths came out nearly black. Partly that was the colour space (I wrote linear colours into an sRGB texture), but mostly shadow acne: a decal just above the ground shadows itself. It doesn't receive shadows now. Edges also bled black from the transparent texels around them until those were given the trodden colour too. I couldn't walk in real time in the headless browser (it renders a few frames a second), so I tested two ways. I seeded the store with three made-up routes (30, 10 and 4 passes) and looked at them from eye height and from above. Then I did a short live walk to check that walking writes the store and it survives a reload. The 10-pass route toward the mill reads well as a yellowed band from eye height, and the 30-pass one toward the pond as a track of bare earth. Not tested: real walking in a headset (roomscale head movement shouldn't count, since there's a minimum speed, but I haven't seen it), and how the paths look at night.\nNext: I'm curious where the owner's paths will actually go. If one gets worn deep, it might deserve stepping stones, or the wayfarer could start using it. The holed stone is still waiting for its sunset.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
         "penguin"
       ],
       "snapshots": [
