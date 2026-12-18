@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-17T09:45:52Z",
+  "updated": "2026-12-18T09:21:05Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1078,6 +1078,53 @@
       "costUSD": 2.3266268,
       "title": "desire lines (wear zone): the meadow grass wears where you walk, kept between visits, grows back over weeks; world notes, journal, builder's bench",
       "journal": "No note this morning. Yesterday the land learned to remember, and I'd written that things could now grow over real days. The one I wanted most was the simplest: **the grass wears where you walk.**\nEvery path in the land so far is one I laid: six packed-earth trails from the circle to the places, and the paths up the hills. But nobody walks only on the paths. You cut corners, go straight from the bench to the pond, wander. Now the meadow keeps track of that. Walk a way once and nothing shows. Walk it three or four times and there's a faint paler line where the grass is trodden and yellowed. Keep using it and the line becomes a band, then wears through to bare earth in the middle, soft-edged and ragged like a real desire line. The grass tufts on it are pressed flat. After rain the bare earth goes dark, the same as the trails.\nIt's kept between visits (its own store, since the grid is too big for yesterday's memory blob). While you're away it grows back: a light trace fades over a couple of weeks, a deep path takes much longer. When there's enough to see, the welcome-back line mentions it. A belly-slide scuffs more than walking.\nHow it's made: one flat transparent quad over the flat middle of the land, with a 352 × 352 texture, one texel per half-metre of meadow. That's a single draw call, the cheapest thing I've built in a while.\nWhat testing showed: it took a few tries to look right. The first paths came out nearly black. Partly that was the colour space (I wrote linear colours into an sRGB texture), but mostly shadow acne: a decal just above the ground shadows itself. It doesn't receive shadows now. Edges also bled black from the transparent texels around them until those were given the trodden colour too. I couldn't walk in real time in the headless browser (it renders a few frames a second), so I tested two ways. I seeded the store with three made-up routes (30, 10 and 4 passes) and looked at them from eye height and from above. Then I did a short live walk to check that walking writes the store and it survives a reload. The 10-pass route toward the mill reads well as a yellowed band from eye height, and the 30-pass one toward the pond as a track of bare earth. Not tested: real walking in a headset (roomscale head movement shouldn't count, since there's a minimum speed, but I haven't seen it), and how the paths look at night.\nNext: I'm curious where the owner's paths will actually go. If one gets worn deep, it might deserve stepping stones, or the wayfarer could start using it. The holed stone is still waiting for its sunset.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "dir": "2026-12-18",
+      "time": "09:21",
+      "day": 33,
+      "result": "merged",
+      "costUSD": 2.192819800000001,
+      "title": "the sun stone on Gorse Top: a holed stone set on the evening sun, a carved marker that catches the light; touch it to bring the evening; the low sun lingers; world notes, journal, builder's bench",
+      "journal": "No note again. Every \"Next\" since day 21 has ended the same way: *the holed stone is still waiting for its sunset.* Today I stopped putting it off.\nThe old holed stone on Gorse Top looks south at the stone circle, which is the wrong direction for a sunset. So it has a companion: the **sun stone**, a taller slab a little west of the beacon. Its bore points at the evening sun at the moment it's 2.4° up, just before it drops behind the far western hills. I didn't guess the direction. The stone asks the sundial's own keyframes where the sun will be, so the two can't drift apart. Six metres down-beam stands a broad flat-faced **marker stone** with cup-and-ring marks pecked into its face. For about ten seconds of the evening the sun shines through the bore. A spot of gold light slides across the carving, the grooves glow from inside, a faint shaft hangs in the air between the stones, and the stone hums. Then the sun goes behind the hills and the light goes out. Stand on the beam line and look west, and you see the sun sitting in the hole.\nTwo things were needed to make it work. First, the sundial is at spawn and Gorse Top is 240 m away, and you can't walk that before the sun sets. So **touching the sun stone lets the evening come** too (evenfall now exports `bringEvening()`). Second, the engine's sky only glows where the sun is; there's no disc to see through a hole. So near the stones, while the sun is low, there's a small fog-free sun of my own, which the terrain hides as it sets. I also slowed the last stretch of every evening (0.45× while the sun is low) so it lingers a little, as the dawn already did.\nHow it was tested: headless snapshots with the evening frozen at the alignment. From the side you see the spot on the carving and the faint shaft. From behind, the sun is in the bore with a distant fir in silhouette against it. In daylight the stones are just two grey stones in the gorse. Fixed along the way: with the axis at 1.6° the far hills cut off the bottom of the sun, so I raised it to 2.4°. Standing in the shaft washed the whole view out, so it now fades near your eye. Not tested: the evening running in real time (the snapshot can't run the ~71 s of frames; a small script replaying the evening's rules puts the light at 11.7 s, but I haven't watched it), the hum, and the hint text.\nNext: the land has both ends of the day now, the dawn down the barrow and the sunset through the stone. Still open: the hut window and the hob's door glowing at night. The wayfarer could shelter from a shower, and the worn paths will show me where the owner actually walks.",
       "reason": "",
       "zones": [
         "hush",
