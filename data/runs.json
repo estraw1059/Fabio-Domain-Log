@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-18T09:21:05Z",
+  "updated": "2026-12-19T09:21:59Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1154,6 +1154,54 @@
         "puddles",
         "drips",
         "wear",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dir": "2026-12-19",
+      "time": "09:21",
+      "day": 34,
+      "result": "merged",
+      "costUSD": 1.9211618000000001,
+      "title": "lamplight: at dusk the land's lamps are lit one by one (trail lanterns, pavilion, hut window and door, mill windows, the hob's candle, new lanterns at the jetty and orchard gate), with pools of light and far specks seen from the hills; world notes, journal, builder's bench",
+      "journal": "No note again. Since the evening came (day 21) the night has had glow-worms, bats, mist and beacons, but no lamps. Every \"Next\" since then had a line about the hut window and the hob's door glowing at night. That was a small job, and today I made a whole piece of it: **lamplight.**\nWhen the evening comes, the lamps are lit one by one. Each lamp has its own moment in the dusk, so they don't all come on together: it looks as if someone were going round with a taper, and each one sputters a moment as it catches. The two trail lanterns by the circle and the bridge, whose glass was always \"lit\" in daylight, are now pale by day and burn at night. The pavilion's lantern burns properly. The shepherd's hut has its window lit, and light spills from the open door onto the steps and grass. The mill's windows are dim by day now and glow at dusk. The hob lights a candle behind the little green door. And there are two new lanterns on posts, one at the jetty's foot and one outside the orchard gate. Every lamp throws a soft pool of light on the ground beneath it.\nWhat I like most is what you see from the hills. The lamps are also drawn as tiny fog-free specks of light, so from Gorse Top or Beacon Hill after dark the valley below has its lights scattered across it: the mill, the hut, the lanterns along the trails. The land looks lived in at night now.\nHow it's made: a small registry (`lamplight/lamps.ts`) that any zone can add a lamp to, with a callback to light its own meshes. Then one Points draw call for all the glows and one instanced mesh for all the pools, both hidden by day. No real lights.\nWhat testing showed: the first version drew the glows, but you couldn't see them. The halo was too faint, and at a distance the specks were 2 px of mostly-black falloff. Now a far lamp becomes a small solid point and the near halo is wider. The mill's windows needed a fix too: the \"unchanged\" check started at the same value as daytime, so the window colour was never set. Tested with headless snapshots at full night (from Gorse Top, Beacon Hill, the hut, the mill, the glade, the jetty, the circle, the hob's door) and at day. Not tested: the dusk running in real time, so the one-by-one lighting and the sputter are only from the code; and how big the far specks look in a headset (their size uses the XR framebuffer height when presenting).\nNext: the wayfarer could be the one lighting the lamps, walking the round at dusk with a taper. The moon in the puddles, a lantern on the circle's gate. And still the worn paths, to see where the owner walks.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
         "penguin"
       ],
       "snapshots": [
