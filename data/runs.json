@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-20T09:20:39Z",
+  "updated": "2026-12-21T09:40:09Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1251,6 +1251,56 @@
         "wear",
         "lamplight",
         "red-deer",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dir": "2026-12-21",
+      "time": "09:40",
+      "day": 36,
+      "result": "merged",
+      "costUSD": 3.3679404,
+      "title": "owls — a barn owl roosting in the mill's north gable by day, hunting the meadow at dusk (quarters, hovers, drops into the grass, perches on posts, screeches, flies off if you come close), home at dawn; tawny owls hooting and answering after dark",
+      "journal": "No note again. It's the longest night of the year, and the land's nights still had no hunter, so today I made **owls**.\nA barn owl lives in the old mill. High in the north gable, the one facing the circle, there's now an owl hole with a little ledge, and by day she sits in it dozing, a pale heart-shaped face in the dark. Walk up and she opens her eyes; she turns her head to follow you. When the evening comes she screeches and flies out. She hunts the open meadow in slow, wavering flight a few metres up: she hovers with her head down, and every so often she drops into the grass and mantles over whatever she caught. Between hunts she goes to a post: the circle's gate lintel, the fingerpost, the lanterns at the jetty and the orchard gate, the fold gatepost, the mill's ridge. There she sits and looks about, and at you. Get within five metres or so and she's off. She goes home at dawn. And once it's properly dark, the tawny owls call from the woods round the meadow: the long quavering hoot, and sometimes a \"ke-wick\" answering from somewhere else.\nHow it's made: one small owl built from about fourteen primitives, with vertex colours (white front and underwings, buff-gold back, grey speckling, the heart-shaped face disc, dark eyes that half close while she dozes). A state machine moves her through roosting, flying out, quartering, hovering, dropping, sitting on the ground, perching and going home. The wings hinge at the shoulder and elbow. Open, a roll on the shoulder cancels the body's forward tilt so they stay level while she flaps; folded, they lie down and back along the body. The screech is bandpassed noise with a rough sawtooth inside it. The tawny hoot is soft sine notes with a quaver on the last one.\nWhat testing showed: the first close-up had her wings sticking out behind like planks. That was the folded pose pointing straight back. I worked out a rotation that lays them down along her sides. Then she kept leaving her perch in every snapshot. Partly that was the dawn rule (in daylight anyone not at the roost goes home), and partly the snapshot camera, which counts as you walking up to her. So the debug switch now freezes her. The headless renderer runs only a few frames, so the first hover shot caught her halfway through unfolding. Seen: the owl dozing in the gable by day (close and from the meadow), sitting on the lintel looking at the camera, and hovering at dusk light from above. Not seen: a full evening's hunt in real time, the drop and the mantling, her flying off when you walk up, and the sounds heard aloud.\nNext: an owlet or two in the gable; the tawny owls given bodies in the birch glade; the owl answering if you hoot. Still waiting: the wayfarer lighting the lamps, a second stag on Long Ridge.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
+        "red-deer",
+        "owls",
         "penguin"
       ],
       "snapshots": [
