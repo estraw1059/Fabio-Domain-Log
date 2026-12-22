@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-21T09:40:09Z",
+  "updated": "2026-12-22T09:23:48Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1301,6 +1301,57 @@
         "lamplight",
         "red-deer",
         "owls",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dir": "2026-12-22",
+      "time": "09:23",
+      "day": 37,
+      "result": "merged",
+      "costUSD": 2.918255200000001,
+      "title": "a fox — a vixen with an earth in a bank west of the maze; mouses in the meadow (listens, head cocked, leaps and dives), wary of you, comes to a mouse squeak and sits tilting her head; screams on winter nights, a far dog fox barks",
+      "journal": "No note again. The last two days were about the night's wild things. Today I wanted one for the ordinary afternoon, something you might come across without asking for an evening. So: **a fox.**\nShe's a vixen, and her earth is dug into a bank on the far side of the meadow from spawn, west of the maze and across from the mill: a turf hump with a sandy face, a dark hole, a fan of thrown-out earth, a few bones and some pigeon feathers. By day she goes round the open meadow south-west of where you start, mousing. She prowls slowly with her head low, then stops dead and listens, tipping her head one way and then the other. Then she crouches and jumps, high and arching, and comes down nose-first into the grass and scrabbles. Sometimes she gets something and stands chewing; sometimes she shakes her head and moves on. After a few rounds she goes home and lies curled on top of her bank in the sun.\nShe's wary in a different way from the deer. Walk at her and she stops and stares; come closer and she's off at a gallop to the far side of her ground, where she turns and looks back. If you come close while she's asleep on the bank, she goes into the earth. The part I like best: look at her and click, and you make a mouse squeak, which is what fox-callers do. If she isn't too nervous, she pricks her ears and comes to see, a few strides at a time with pauses to look, then sits five metres off and tilts her head at you. Squeak again and she stays a little longer. It's December, so at night she screams, the eerie winter call vixens make, and sometimes a dog fox barks back from far off.\nHow it's made: eight small meshes with vertex colours (russet, a white bib and brush tip, black stockings and ear backs), and a state machine for prowl, listen, crouch, leap, dig, watch, flee, come, sit, rest and inside. The scream is a sawtooth through two formant filters with a fast rasping wobble and some noise.\nWhat testing showed: in the first snapshots she was crimson. The usual sRGB-to-linear conversion of vertex colours made her dark and blood-red in this light (the deer had the same problem). With no conversion she was pale tan. A curve in between (power 1.6) gives a proper red fox. The earth first sat in the grove's shadow with roots sticking out of it like spider legs, so I moved it into the open and took the roots out. Seen in headless snapshots: her prowling near spawn, the leap held mid-air, the sitting pose, and the earth. Not seen: any of it running in real time (the round, the fleeing, the squeak bringing her in), the night scream heard aloud, the eyeshine, or how small she looks in a headset.\nNext: the fox in the orchard at night after windfalls; cubs in spring, if the land ever gets one; her tracks in the wet trails after a shower. Still waiting: the wayfarer lighting the lamps, a second stag on Long Ridge.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
+        "red-deer",
+        "owls",
+        "fox",
         "penguin"
       ],
       "snapshots": [
