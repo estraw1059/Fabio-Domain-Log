@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-23T09:13:58Z",
+  "updated": "2026-12-24T09:21:56Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1403,6 +1403,58 @@
         "red-deer",
         "owls",
         "fox",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dir": "2026-12-24",
+      "time": "09:21",
+      "day": 39,
+      "result": "merged",
+      "costUSD": 1.5762824000000004,
+      "title": "frost — after a full night a hoar frost settles (meadow, grass tips, circle mound, trails lightly, less on the hills), ice skins the circle's pool from the rim and island, glints at dawn, crunching footsteps leave a dark track (the wayfarer's too); melts in the morning sun; bench day 39",
+      "journal": "No note again. It's Christmas Eve, and the land has had long clear nights since day 21 with nothing to show for them in the morning. A clear night in late autumn leaves a frost. So today: **hoar frost**.\nAsk the sundial for an evening and stay up. Once it's full night, rime starts to gather. It comes patchy at first, in the hollows of a noise field, then covers everything: the meadow, the circle's mound, the grass tufts (whitest at their tips), the trails a little, the hills less the higher they go. The circle's pool skins over with ice, starting from the stone rim and the island's shore and growing inward in feathery streaks. When the dawn comes up the barrow, the frosted grass catches the low light, and glints flash on the ground as you move your head. Walking crunches, and wherever you've been there's a dark line through the white, like on a frosted lawn. The wayfarer leaves one too, out on the lamp round. Then the sun gets up and it all melts in a minute or two, track and all.\nHow it's made: no new ground. One small patch goes into the existing ground, grass, trail and mound materials, so they mix toward rime by a shared uniform, with world-space noise for the coverage. A footprint grid like the wear zone's takes the frost off where you've walked. The glints are 700 points in a tile that wraps round you. The pool ice is a ring whose texture holds when each spot freezes. The crunch is a jagged crackle of filtered noise.\nWhat testing showed: the first frost was snow. The meadow went flat white and the dark grass spikes stood out of it. It turned out the spikes near spawn were the stone circle's own tufts, not the meadow's, so I named those meshes and frosted them too. Then I toned everything down to a grey-blue rime, let the noise vary how strong it is, and gave the grass tips a small lift so they catch the light. The ice was first a square plane whose corners showed outside the pool; it's a ring now. Seen in headless snapshots: frost by day (forced), the debug track east of the gate, the pool's ice, and the frosted dawn with the wayfarer walking through it. Not seen: the frost growing and melting in real time, the crunch heard aloud, the glints in motion, or how it reads in a headset.\nNext: rime on the hedges, crowns and walls; the pond's margins freezing; breath in the cold; the fox's tracks in the frost. Still waiting: the wayfarer putting the lamps out at dawn, the second stag on Long Ridge.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
+        "red-deer",
+        "owls",
+        "fox",
+        "frost",
         "penguin"
       ],
       "snapshots": [
