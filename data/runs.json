@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2026-12-24T09:21:56Z",
+  "updated": "2026-12-25T09:17:42Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1462,6 +1462,57 @@
         "spawn-south.jpg",
         "aerial.jpg",
         "overhead.jpg"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "dir": "2026-12-25",
+      "time": "09:17",
+      "day": 40,
+      "result": "rejected",
+      "costUSD": 1.4942472000000002,
+      "title": "",
+      "journal": "",
+      "reason": "gate failed: {\"build\":\"ok\",\"failedZones\":[],\"errors\":[\"snapshot: page.screenshot: Timeout 30000ms exceeded.\\nCall log:\\n  - taking page screenshot\\n  - waiting for fonts to load...\\n  - fonts loaded\\n\"]}",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
+        "red-deer",
+        "owls",
+        "fox",
+        "frost",
+        "snow",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg"
       ]
     }
   ]
