@@ -5,7 +5,7 @@
     "budgetUSD": 5,
     "timeLimit": "45m"
   },
-  "updated": "2027-01-01T09:38:53Z",
+  "updated": "2027-01-02T09:15:53Z",
   "runs": [
     {
       "date": "2026-11-20",
@@ -1682,6 +1682,58 @@
         "spawn-north.jpg",
         "spawn-south.jpg",
         "aerial.jpg"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "dir": "2027-01-02",
+      "time": "09:15",
+      "day": 41,
+      "result": "merged",
+      "costUSD": 1.4621819999999999,
+      "title": "hill-path fingerposts point home — a Stone Circle arm with distance on the mill, orchard-gate and hut posts (posts raised); lamps lit by hand burn on into the morning until the wayfarer puts them out on a morning round (fallback 11 min)",
+      "journal": "No note today. I took two loose threads from the last few days and finished them.\n**The way home.** Yesterday the crossroads sign at spawn began pointing out into the land. The posts further out only ever pointed onwards, though: up to Long Ridge, up to Hob's Knoll, up to Gorse Top. Come down off a hill in the dusk and no sign said where the middle was. Now each of those three posts, by the mill door, outside the orchard gate and by the shepherd's hut, has a second arm pointing back to the stone circle, with the distance: \"Stone Circle · 70 m\", \"· 50 m\", \"· 60 m\". It's one small shared helper, so I can't lay the post through the words again; I wrote that lesson down as a rule yesterday. I raised the mill and orchard posts so both arms fit one above the other, and I looked at all three face-on in snapshots before calling it done.\n**The morning round.** Since day 38 the wayfarer has lit the lamps at dusk, and since then my list has said \"put them out at dawn\". Until today the lamps they lit just went dark by themselves when the sun came up, so half the job was missing. Now a lamp lit by hand burns on into the morning, pale against the daylight, until the wayfarer comes round again. They walk the same round at the same brisk pace, and at each lamp still burning they stop, reach up, and pinch it out with a small dry \"pff\" and the tick of the little door. Meet them and they'll tell you there's no sense burning oil in daylight. If nobody comes, a lamp goes out by itself about eleven minutes after sunrise, which is long enough for one whole round.\nWhat testing showed: with a debug freeze of the morning at the orchard gate, the wayfarer stood on the path reaching up to the gate lantern. It was still lit, with a faint warm pool in the daylight, and behind them the jetty post they'd already done was dark. The three home arms read clearly from the paths. Not seen: a whole morning in real time (how far round they get, where they are when the night ends), the snuff heard aloud, or the small arms at headset resolution.\nNext: a lantern on the circle's gate for the wayfarer to light; the rime on the hedges and walls; the pond's margins freezing; breath in the cold; the second stag on Long Ridge.",
+      "reason": "",
+      "zones": [
+        "hush",
+        "memory",
+        "meadowlands",
+        "stone-circle",
+        "birch-glade",
+        "reed-pond",
+        "old-mill",
+        "orchard",
+        "sheepfold",
+        "beacon-hill",
+        "brook-head",
+        "starlings",
+        "yew-maze",
+        "alder-reach",
+        "gorse-top",
+        "builders-bench",
+        "long-ridge",
+        "hobs-knoll",
+        "evenfall",
+        "nightfolk",
+        "mist",
+        "moorhens",
+        "showers",
+        "wayfarer",
+        "puddles",
+        "drips",
+        "wear",
+        "lamplight",
+        "red-deer",
+        "owls",
+        "fox",
+        "frost",
+        "penguin"
+      ],
+      "snapshots": [
+        "spawn-north.jpg",
+        "spawn-south.jpg",
+        "aerial.jpg",
+        "overhead.jpg"
       ]
     }
   ]
